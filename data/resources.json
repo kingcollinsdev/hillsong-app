@@ -1,0 +1,56 @@
+[
+  {
+    "id": "res-1",
+    "tag": "Sermon notes",
+    "title": "What Should I Believe?",
+    "subtitle": "Notes PDF · Mark Wilkinson",
+    "category": "sermon-notes",
+    "color": "red",
+    "link": "https://mcusercontent.com/dbe11879fbca6fe6660fd7884/files/6a859dff-2d3d-bea4-6c76-bbf637f65435/WHAT_SHOULD_I_BELIEVE_17.05.2026.pdf"
+  },
+  {
+    "id": "res-2",
+    "tag": "Connect",
+    "title": "Prague Connect",
+    "subtitle": "Find out more",
+    "category": "connect",
+    "color": "green",
+    "link": "https://www.hillsongberlin.de/prague/"
+  },
+  {
+    "id": "res-3",
+    "tag": "Connect",
+    "title": "Warsaw Connect",
+    "subtitle": "Find out more",
+    "category": "connect",
+    "color": "green2",
+    "link": "https://www.hillsongberlin.de/warsaw/"
+  },
+  {
+    "id": "res-4",
+    "tag": "Youth",
+    "title": "Encounter Conference",
+    "subtitle": "Youth & Young Adults · Aug 20\u201321",
+    "category": "kids",
+    "color": "gold",
+    "link": "https://givingonline.eu/encounter-2026/"
+  },
+  {
+    "id": "res-5",
+    "tag": "Community",
+    "title": "Find a Community Group",
+    "subtitle": "Email the team to get connected",
+    "category": "connect",
+    "color": "red",
+    "link": "mailto:juliane.winter@berlinteam.org"
+  },
+  {
+    "id": "res-7",
+    "tag": "Podcast",
+    "title": "The Hillsong Berlin Podcast",
+    "subtitle": "All messages on Spotify",
+    "category": "media",
+    "color": "ink",
+    "link": "https://open.spotify.com/show/5JKoCMGgGOVykUy3VUqrCY"
+  }
+]

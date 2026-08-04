@@ -1,0 +1,104 @@
+[
+  {
+    "id": "evt-1",
+    "title": "Sunday Services",
+    "date": "2026-08-02",
+    "time": "10:30, 12:30, 14:30",
+    "location": "Klosterstr. 44",
+    "tag": "Service",
+    "color": "red",
+    "link": "https://goo.gl/maps/Lii82U64BHu8VN1cA"
+  },
+  {
+    "id": "evt-2",
+    "title": "Dinner Parties in the Park",
+    "date": "2026-08-06",
+    "time": "18:30",
+    "location": "All over Berlin",
+    "tag": "Community",
+    "color": "green",
+    "link": "https://qrco.de/bgrfkc"
+  },
+  {
+    "id": "evt-3",
+    "title": "Sunday Services",
+    "date": "2026-08-09",
+    "time": "10:30, 12:30, 14:30",
+    "location": "Klosterstr. 44",
+    "tag": "Service",
+    "color": "red",
+    "link": "https://goo.gl/maps/Lii82U64BHu8VN1cA"
+  },
+  {
+    "id": "evt-4",
+    "title": "Sunday Services",
+    "date": "2026-08-16",
+    "time": "10:30, 12:30, 14:30",
+    "location": "Klosterstr. 44",
+    "tag": "Service",
+    "color": "red",
+    "link": "https://goo.gl/maps/Lii82U64BHu8VN1cA"
+  },
+  {
+    "id": "evt-5",
+    "title": "Encounter Conference",
+    "subtitle": "Youth & Young Adults",
+    "date": "2026-08-20",
+    "time": "19:00",
+    "location": "Klosterstr. 44",
+    "tag": "Youth",
+    "color": "ink",
+    "link": "https://givingonline.eu/encounter-2026/"
+  },
+  {
+    "id": "evt-6",
+    "title": "Encounter Conference",
+    "subtitle": "Youth & Young Adults",
+    "date": "2026-08-21",
+    "time": "10:00",
+    "location": "Klosterstr. 44",
+    "tag": "Youth",
+    "color": "ink",
+    "link": "https://givingonline.eu/encounter-2026/"
+  },
+  {
+    "id": "evt-7",
+    "title": "Sunday Services",
+    "date": "2026-08-23",
+    "time": "10:30, 12:30, 14:30",
+    "location": "Klosterstr. 44",
+    "tag": "Service",
+    "color": "red",
+    "link": "https://goo.gl/maps/Lii82U64BHu8VN1cA"
+  },
+  {
+    "id": "evt-8",
+    "title": "Welcome to Church Party",
+    "date": "2026-08-28",
+    "time": "19:00",
+    "location": "Klosterstr. 44",
+    "tag": "Community",
+    "color": "green2",
+    "link": "https://forms.gle/STZJrMyDGTuP1goE7"
+  },
+  {
+    "id": "evt-9",
+    "title": "Sunday Services",
+    "date": "2026-08-30",
+    "time": "10:30, 12:30, 14:30",
+    "location": "Klosterstr. 44",
+    "tag": "Service",
+    "color": "red",
+    "link": "https://goo.gl/maps/Lii82U64BHu8VN1cA"
+  },
+  {
+    "id": "evt-10",
+    "title": "Heart for God's House — Vision Night",
+    "date": "2026-09-10",
+    "time": "19:00",
+    "location": "Klosterstr. 44",
+    "tag": "Community",
+    "color": "green",
+    "link": "https://goo.gl/maps/Lii82U64BHu8VN1cA"
+  }
+]

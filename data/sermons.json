@@ -1,0 +1,75 @@
+[
+  {
+    "id": "365PFJe4AMRoAqWSSVZfwn",
+    "title": "Overcoming Stories",
+    "speaker": "Eunice, Ayo, Olga, Vanessa, Joshua, David, April, Victor",
+    "duration": "1 hr 21 min",
+    "date": "2026-07-29",
+    "featured": true,
+    "color": "ink"
+  },
+  {
+    "id": "6hKKbD4LemrrXk532OJEEn",
+    "title": "Beware Of The Thorns",
+    "speaker": "Ps Mark Wilkinson",
+    "duration": "29 min",
+    "date": "2026-07-22",
+    "featured": false,
+    "color": "green"
+  },
+  {
+    "id": "0v15aiGCSoGLyjuunBogrv",
+    "title": "Called to Influence, Created to Serve",
+    "speaker": "Dennis",
+    "duration": "34 min",
+    "date": "2026-07-15",
+    "featured": false,
+    "color": "red"
+  },
+  {
+    "id": "2DmoKmYS0twSR9nI5iPhUG",
+    "title": "Think Twice",
+    "speaker": "Robert",
+    "duration": "28 min",
+    "date": "2026-07-08",
+    "featured": false,
+    "color": "green2"
+  },
+  {
+    "id": "557o0CtICekKy67ghAaBEt",
+    "title": "Positioned To Flourish",
+    "speaker": "Ps Mark Wilkinson",
+    "duration": "27 min",
+    "date": "2026-07-01",
+    "featured": false,
+    "color": "ink"
+  },
+  {
+    "id": "1T5V9fCQeGgT3i5XpU0T89",
+    "title": "A Eins (A1)",
+    "speaker": "Martins",
+    "duration": "27 min",
+    "date": "2026-06-24",
+    "featured": false,
+    "color": "green"
+  },
+  {
+    "id": "64F4Dhhuc6cM8GhVmNpiyB",
+    "title": "What Should I Believe?",
+    "speaker": "Mark Wilkinson",
+    "duration": "40 min",
+    "date": "2026-05-20",
+    "featured": false,
+    "color": "red",
+    "notesUrl": "https://mcusercontent.com/dbe11879fbca6fe6660fd7884/files/6a859dff-2d3d-bea4-6c76-bbf637f65435/WHAT_SHOULD_I_BELIEVE_17.05.2026.pdf"
+  },
+  {
+    "id": "0ThfSQk0WkJktHkYs9a3bn",
+    "title": "Secure In Christ",
+    "speaker": "Joyce Wilkinson",
+    "duration": "29 min",
+    "date": "2026-05-13",
+    "featured": false,
+    "color": "green2"
+  }
+]
